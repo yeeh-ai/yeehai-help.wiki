@@ -42,13 +42,13 @@ For studies with selection tasks, compare how participants answered across sessi
 
 As you identify insights, document them as findings linked to your learning goals. This creates a traceable connection from raw data to actionable insights.
 
-### 6. Mark sessions as analyzed
+### 6. Mark sessions as reviewed
 
-After reviewing a session, mark it as analyzed. This helps you track which sessions you've covered and prioritize new ones as they come in.
+After reviewing a session, mark it as reviewed. This helps you track which sessions you've covered and prioritize new ones as they come in.
 
 ## Tips
 
-- **Prioritize unanalyzed sessions** — Focus on new sessions first
+- **Prioritize unreviewed sessions** — Focus on new sessions first
 - **Look for patterns, not individual opinions** — One person's frustration is an anecdote. Three people struggling at the same point is a usability issue
 - **Quote participants directly** — When reporting findings, use their actual words. "I have no idea what this does" is more compelling than "User was confused"
 - **Connect findings to goals** — This helps you answer the specific questions you set out to investigate
