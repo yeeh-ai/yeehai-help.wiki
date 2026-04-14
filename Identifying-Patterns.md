@@ -5,7 +5,9 @@ The real value of user research comes from patterns — things that happen acros
 ## What to look for
 
 ### Behavior patterns
+
 Multiple participants doing the same unexpected thing:
+
 - Clicking the wrong element to accomplish a task
 - Looking in the wrong place for a feature
 - Skipping or ignoring an important step
@@ -13,7 +15,9 @@ Multiple participants doing the same unexpected thing:
 If 3 out of 5 participants click the same wrong button, that's a design issue, not a user issue.
 
 ### Confusion patterns
+
 Multiple participants expressing similar confusion:
+
 - "I don't know what this means"
 - "Wait, I thought this would..."
 - "Where do I go now?"
@@ -21,7 +25,9 @@ Multiple participants expressing similar confusion:
 Use semantic search across sessions to find these. Search for terms like "confused", "not sure", "expected", "thought it would".
 
 ### Success patterns
+
 Things that work well are also patterns worth documenting:
+
 - Tasks most participants complete quickly and confidently
 - Features that get positive reactions
 - Flows where participants say "oh, that's nice"
@@ -29,7 +35,9 @@ Things that work well are also patterns worth documenting:
 These confirm what you should keep — not just what to fix.
 
 ### Drop-off patterns
+
 Points where participants give up, get stuck, or need to backtrack. Common signals:
+
 - Long pauses with no action
 - Repeated back-and-forth between pages
 - Abandoning a task or asking "am I done?"
@@ -46,11 +54,11 @@ Research by Nielsen Norman Group suggests 5 users find roughly 80% of usability 
 
 Semantic search finds content by meaning, not just keywords. Good search queries:
 
-| Instead of | Try |
-|-----------|-----|
-| "button" | "couldn't find the button" |
-| "pricing" | "confusion about pricing" |
-| "signup" | "difficulty creating account" |
+| Instead of | Try                           |
+| ---------- | ----------------------------- |
+| "button"   | "couldn't find the button"    |
+| "pricing"  | "confusion about pricing"     |
+| "signup"   | "difficulty creating account" |
 
 Describe the experience you're looking for, not just the feature name.
 

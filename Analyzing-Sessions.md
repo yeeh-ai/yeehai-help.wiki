@@ -21,6 +21,7 @@ Transcription summaries give you the key points of each session without reading 
 ### 2. Search across sessions
 
 Use semantic search to find specific topics across all sessions. For example:
+
 - "confusion with pricing"
 - "signup flow difficulty"
 - "positive reaction to dashboard"
@@ -34,6 +35,7 @@ When a summary or search result surfaces something interesting, read the full tr
 ### 4. Review task responses
 
 For studies with selection tasks, compare how participants answered across sessions. Look for:
+
 - Tasks most participants rated as difficult
 - Features that were consistently noticed (or missed)
 - Patterns in free-text responses

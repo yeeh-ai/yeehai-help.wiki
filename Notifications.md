@@ -4,8 +4,8 @@ Yeehai can notify you when something happens in your project, so you don't have 
 
 ## Available notifications
 
-| Event | Description |
-|-------|-------------|
+| Event                 | Description                                                           |
+| --------------------- | --------------------------------------------------------------------- |
 | **Completed session** | A participant finished their session and it's ready for you to review |
 
 ## Notification channels

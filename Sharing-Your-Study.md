@@ -11,16 +11,19 @@ Participants open the link, see the scenario and tasks, and complete the session
 You don't need a formal recruitment panel. For most indie and small-team products, 3-5 testers is enough to find major issues. Here are ways to find them:
 
 ### Your network
+
 - Friends, family, or coworkers who haven't used your product
 - People in your Slack/Discord communities
 - Fellow builders who'll test yours if you test theirs
 
 ### Social media
+
 - Post in relevant subreddits (e.g., r/SideProject, r/startups, niche communities)
 - Share on Twitter/X with context about what you're building
 - Post in indie hacker communities (Indie Hackers, Product Hunt discussions)
 
 ### Your existing users
+
 - Email a small segment asking for feedback
 - Add a feedback prompt in your app
 - Reach out to recent signups who haven't activated yet — they often have the freshest perspective
@@ -38,6 +41,7 @@ You don't need a formal recruitment panel. For most indie and small-team product
 ## Platforms
 
 Sessions can be completed on:
+
 - **Desktop** — Browser-based, no install needed
 - **iOS** — Uses the Yeehai participation app
 - **Android** — Uses the Yeehai participation app

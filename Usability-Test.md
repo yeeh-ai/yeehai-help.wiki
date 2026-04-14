@@ -12,14 +12,17 @@ A usability test evaluates whether users can complete specific tasks in your pro
 ## Example plan
 
 ### Learning goals
+
 - Can users complete the signup flow without getting stuck?
 - Do users understand how to create their first [item]?
 - Where do users hesitate or make errors?
 
 ### Scenario
+
 > You just heard about [product name] and want to try it out. Your goal is to sign up and [core first action].
 
 ### Tasks
+
 1. Open the app and create an account
    - URL: https://your-app.com
 2. [Core first action — e.g., "Create your first project"]

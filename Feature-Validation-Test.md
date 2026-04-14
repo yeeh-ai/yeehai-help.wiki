@@ -12,14 +12,17 @@ A feature validation test checks whether a new feature makes sense to users befo
 ## Example plan
 
 ### Learning goals
+
 - Do users understand what the new [feature] does?
 - Can users accomplish [the core feature task] without help?
 - Does this feature feel valuable — would they use it again?
 
 ### Scenario
+
 > You've been using [product name] for a while. You noticed there's a new [feature area] and want to check it out.
 
 ### Tasks
+
 1. Open the app and find the new [feature]
    - URL: https://your-app.com
 2. Try to [core feature action — e.g., "create an automated report"]
@@ -48,12 +51,12 @@ A feature validation test checks whether a new feature makes sense to users befo
 
 A feature validation test is different from a [[Usability Test]]:
 
-| Feature validation | Usability test |
-|---|---|
-| "Does this feature make sense?" | "Can users complete this flow?" |
-| Tests whether to build/keep it | Tests how well it works |
-| Rough MVP is fine | Needs a complete flow |
-| Focus on comprehension and value | Focus on completion and errors |
+| Feature validation               | Usability test                  |
+| -------------------------------- | ------------------------------- |
+| "Does this feature make sense?"  | "Can users complete this flow?" |
+| Tests whether to build/keep it   | Tests how well it works         |
+| Rough MVP is fine                | Needs a complete flow           |
+| Focus on comprehension and value | Focus on completion and errors  |
 
 Often you'll run a validation test first, then a usability test after refining based on the results.
 

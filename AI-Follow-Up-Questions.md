@@ -20,11 +20,13 @@ In traditional unmoderated testing, you only get what participants volunteer. Ma
 ## When to enable
 
 **Enable (default) when:**
+
 - You want qualitative insights about why users behave the way they do
 - You're testing with a small number of participants and want maximum depth from each session
 - Your tasks involve subjective judgment or exploration
 
 **Disable when:**
+
 - You want to measure pure task completion without any external influence
 - You're running a study where the participant's uninterrupted behavior is the primary data point
 - You have a very large number of participants and don't need depth from each one

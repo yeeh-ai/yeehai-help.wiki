@@ -12,14 +12,17 @@ A first impressions test measures what new users think and do when they encounte
 ## Example plan
 
 ### Learning goals
+
 - Do users understand what the product does within 30 seconds?
 - What's the first action users try to take?
 - Do users feel confident enough to sign up?
 
 ### Scenario
+
 > You heard about this app from a friend who said it helps with [your product's purpose]. You're checking it out for the first time to see if it's worth trying.
 
 ### Tasks
+
 1. Look at the homepage and describe out loud what you think this product does
 2. Without signing up, explore the site and tell us what stands out to you
 3. Now try to create an account

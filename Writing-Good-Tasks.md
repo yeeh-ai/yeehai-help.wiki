@@ -41,6 +41,7 @@ Instructions for participants with no response expected. Use this for most tasks
 Participants pick one option from a list. Use for preference questions or categorization.
 
 > "How would you describe the signup process? (pick one)"
+>
 > - Very easy
 > - Somewhat easy
 > - Neutral
@@ -52,6 +53,7 @@ Participants pick one option from a list. Use for preference questions or catego
 Participants pick one or more options. Use when multiple answers are valid.
 
 > "Which features did you notice on the dashboard? (pick all that apply)"
+>
 > - Task list
 > - Calendar view
 > - Team activity feed
@@ -63,6 +65,7 @@ Participants pick one or more options. Use when multiple answers are valid.
 Participants type a free-text answer. **Use sparingly** — most people give short, unhelpful written answers. The AI follow-up questions during the session produce better qualitative data than text prompts.
 
 Only use when you specifically need written input, like:
+
 > "What would you search for to find project templates?"
 
 ## How many tasks?

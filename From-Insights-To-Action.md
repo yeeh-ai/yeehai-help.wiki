@@ -7,6 +7,7 @@ Research is only useful if it changes what you build. This article covers how to
 Not all findings are equal. Prioritize by:
 
 ### Severity
+
 How much does this issue block the user?
 
 - **Critical** — Users cannot complete a core task (e.g., can't sign up, can't find the main feature)
@@ -14,12 +15,14 @@ How much does this issue block the user?
 - **Minor** — Users notice it but it doesn't block them (e.g., visual inconsistency, minor wording issue)
 
 ### Frequency
+
 How many participants hit this issue?
 
 - If 4 out of 5 participants struggled at the same point, fix it first
 - If 1 out of 5 had a unique issue, note it but don't prioritize it
 
 ### Impact on your goals
+
 Does this directly affect what you set out to learn?
 
 If your goal was "Can users complete checkout?" and 3 participants failed at the payment step, that's your top priority — regardless of other interesting findings.

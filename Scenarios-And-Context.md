@@ -17,12 +17,15 @@ Without a scenario, participants approach your product as testers — clicking a
 ### Examples
 
 **For a project management app:**
+
 > You just joined a new team at work and they use this app to manage projects. You need to get set up and start tracking your first task.
 
 **For an e-commerce site:**
+
 > You're looking for a birthday gift for a friend who's into cooking. You heard about this site from a coworker.
 
 **For a SaaS landing page:**
+
 > Your team has been struggling to coordinate schedules. A friend recommended this tool. You're checking it out to see if it's worth trying.
 
 ## Auto-open URLs
@@ -30,6 +33,7 @@ Without a scenario, participants approach your product as testers — clicking a
 If your product is web-based, include the URL in the scenario. Yeehai can automatically open it for participants when their session starts, so they don't have to copy-paste anything.
 
 This works well for:
+
 - Landing pages
 - Web apps
 - Specific pages you want feedback on (e.g., a new pricing page)

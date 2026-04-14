@@ -6,16 +6,17 @@ Learning goals are the questions you want your study to answer. They guide how Y
 
 Good learning goals are **specific**, **observable**, and **answerable from a user session**.
 
-| Vague | Specific |
-|-------|----------|
-| "Is the app easy to use?" | "Can users complete signup without getting stuck?" |
-| "Do people like the design?" | "Do users notice the call-to-action on the landing page?" |
-| "Is onboarding good?" | "Can new users create their first project within 2 minutes?" |
-| "What do people think?" | "Do users understand what the product does from the homepage?" |
+| Vague                        | Specific                                                       |
+| ---------------------------- | -------------------------------------------------------------- |
+| "Is the app easy to use?"    | "Can users complete signup without getting stuck?"             |
+| "Do people like the design?" | "Do users notice the call-to-action on the landing page?"      |
+| "Is onboarding good?"        | "Can new users create their first project within 2 minutes?"   |
+| "What do people think?"      | "Do users understand what the product does from the homepage?" |
 
 ## Categories of learning goals
 
 ### Usability goals
+
 Can people accomplish what they need to?
 
 - "Can users find the settings page?"
@@ -23,6 +24,7 @@ Can people accomplish what they need to?
 - "Do users understand how to invite a teammate?"
 
 ### Comprehension goals
+
 Do people understand what they're looking at?
 
 - "Do users understand what this product does from the landing page?"
@@ -30,6 +32,7 @@ Do people understand what they're looking at?
 - "Is the empty state clear about what to do first?"
 
 ### Navigation goals
+
 Can people find their way around?
 
 - "Can users find where to edit their profile?"
@@ -37,6 +40,7 @@ Can people find their way around?
 - "Can users find the help documentation?"
 
 ### First impression goals
+
 What's the initial reaction?
 
 - "What's the first thing users try to do on the dashboard?"
