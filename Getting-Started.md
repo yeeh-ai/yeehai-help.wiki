@@ -27,6 +27,8 @@ Yeehai picks sensible defaults for:
 - **Platforms** — iOS, Android, and/or Desktop
 - **Language** — For the participant interface and transcription
 - **AI follow-ups** — Whether AI asks participants follow-up questions during the session (enabled by default)
+- **Landing page message** — An optional custom message shown to participants before they start the session
+- **Final message** — An optional custom message shown to participants after they finish
 
 You can customize any of these. When the plan looks good, confirm to create the invitation link.
 
