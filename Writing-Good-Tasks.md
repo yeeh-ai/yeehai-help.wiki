@@ -26,6 +26,10 @@ Tasks are the instructions participants follow during a session. Good tasks reve
 
 ## Task types
 
+### Intro
+
+A special introductory step shown before the main tasks begin. Use this to welcome participants, set expectations, or provide additional context beyond the scenario. Unlike other task types, the intro is always shown first regardless of task randomization.
+
 ### Message (default)
 
 Instructions for participants with no response expected. Use this for most tasks — it tells participants what to do next.
