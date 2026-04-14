@@ -43,4 +43,5 @@ Common study types:
 - [[Getting Started]] — Run your first study in minutes
 - [[Writing Good Tasks]] — How to write effective task instructions
 - [[Defining Learning Goals]] — How to articulate what you want to learn
+- [[Notifications]] — Get notified when sessions are completed
 - [[FAQ]] — Common questions

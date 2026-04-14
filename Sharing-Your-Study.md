@@ -48,3 +48,4 @@ Your plan specifies which platforms are available. If you're testing a mobile ap
 
 - [[Getting Started]] — Full walkthrough including launch and sharing
 - [[AI Follow Up Questions]] — What participants experience during the session
+- [[Notifications]] — Get notified when sessions are completed
