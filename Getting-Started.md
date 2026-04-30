@@ -24,7 +24,7 @@ You can refine the plan through conversation. For example: "Add a task where the
 
 Yeehai picks sensible defaults for:
 
-- **Platforms** — iOS, Android, and/or Desktop
+- **Platforms** — iOS, Android, and/or Desktop. If you're testing a mobile app, pick the matching mobile platform only — leave Desktop off so participants don't try the wrong surface
 - **Language** — For the participant interface and transcription
 - **AI follow-ups** — Whether AI asks participants follow-up questions during the session (enabled by default)
 - **Landing page message** — An optional custom message shown to participants before they start the session
