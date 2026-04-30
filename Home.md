@@ -30,7 +30,7 @@ There are two modes:
 
 ## Study types
 
-Yeehai supports **unmoderated testing with guided tasks**. Participants complete tasks independently — no live moderator needed. This makes it easy to collect feedback asynchronously.
+Yeehai is for **unmoderated testing with guided tasks** — participants complete tasks on their own time, on devices they already have, and you bring your own testers. There's no live moderator and no participant recruitment service. This keeps studies cheap and fast to run, which is the point.
 
 Common study types:
 
