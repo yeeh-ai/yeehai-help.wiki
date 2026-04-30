@@ -30,6 +30,10 @@ Tasks are the instructions participants follow during a session. Good tasks reve
 
 A special introductory step shown before the main tasks begin. Use this to welcome participants, set expectations, or provide additional context beyond the scenario. Unlike other task types, the intro is always shown first regardless of task randomization.
 
+### Outro
+
+A closing step shown after the main tasks finish. Use this to thank participants, explain next steps, or share a follow-up link. Like the intro, it's pinned to the end and isn't affected by task randomization.
+
 ### Message (default)
 
 Instructions for participants with no response expected. Use this for most tasks — it tells participants what to do next.
@@ -62,9 +66,9 @@ Participants pick one or more options. Use when multiple answers are valid.
 
 ### Text Prompt
 
-Participants type a free-text answer. **Use sparingly** — most people give short, unhelpful written answers. The AI follow-up questions during the session produce better qualitative data than text prompts.
+Participants type a free-text answer. **Rarely the right choice.** AI follow-up questions already cover open-ended questioning during the session, and they produce richer qualitative data than typed responses — most people give short, unhelpful written answers.
 
-Only use when you specifically need written input, like:
+Only use Text Prompt when you specifically need a typed answer, like a written input you'll match against later:
 
 > "What would you search for to find project templates?"
 
